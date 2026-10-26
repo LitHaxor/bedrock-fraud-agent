@@ -1,0 +1,30 @@
+[project]
+name = "bedrock-fraud-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "bedrock-agentcore==1.30.0",
+  "mcp==2.3.0",
+  "pandas==3.1.2",
+  "pyarrow==26.0.1",
+  "strands-agents[otel]==1.71.0",
+]
+
+[project.optional-dependencies]
+dev = ["mlflow==3.19.0", "pytest==9.2.0", "pytest-cov==7.1.0", "ruff==0.17.8"]
+
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["fraud_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
