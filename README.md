@@ -1,5 +1,7 @@
 # Fraud alert triage agents on AWS
 
+> **Technical Report:** [report.md](report.md) | [report.pdf](report.pdf)
+
 Two Strands agents triage held card transactions for a fraud analyst. The investigator looks up the facts through MCP tools and proposes block, verify or clear. The reviewer checks the case and sends it back once if a reason is wrong. A person makes the final call.
 
 ```
